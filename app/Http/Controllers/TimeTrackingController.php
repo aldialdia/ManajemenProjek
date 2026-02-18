@@ -544,5 +544,13 @@ class TimeTrackingController extends Controller
             'elapsed_seconds' => $runningEntry->current_elapsed_seconds,
         ]);
     }
+
+    /**
+     * Show popup timer window (standalone page).
+     */
+    public function popup(): View
+    {
+        return view('time-tracking.popup');
+    }
 }
 
